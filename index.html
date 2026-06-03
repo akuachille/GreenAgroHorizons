@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenAgro Horizons Ltd. | Climate-Resilient Agribusiness, Rwanda</title>
+    <meta name="description" content="GreenAgro Horizons Ltd. is a modern, climate-resilient agribusiness based in Gashora, Bugesera, Rwanda. Specializing in high-yield protected horticulture using advanced greenhouses and smart drip irrigation.">
+    <meta name="keywords" content="GreenAgro Horizons, Rwanda Agribusiness, Gashora Bugesera, Climate-Resilient Agriculture, Greenhouses Rwanda, Drip Irrigation, Crop Exports Rwanda">
+    <meta name="author" content="GreenAgro Horizons Ltd.">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="GreenAgro Horizons Ltd. | Smart Climate-Resilient Horticulture">
+    <meta property="og:description" content="insulating agricultural production from weather patterns using advanced greenhouse infrastructure and drip-irrigation networks in Rwanda.">
+    <meta property="og:image" content="greenhouse_hero.png">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="Index.css">
+</head>
+<body>
+
+    <!-- Scroll Indicator -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#home" class="logo-area" id="nav-logo">
+                <svg class="logo-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2C6.48 2 2 6.48 2 12c0 3.06 1.38 5.8 3.58 7.68L12 12l6.42 7.68C20.62 17.8 22 15.06 22 12c0-5.52-4.48-10-10-10z"></path>
+                    <path d="M12 2v10"></path>
+                    <path d="M12 22v-3"></path>
+                    <path d="M5.58 19.68a1 1 0 0 1-.2-.82L7 12l-1.62-6.86a1 1 0 0 1 1.25-1.2L12 5.5l5.37-1.56a1 1 0 0 1 1.25 1.2L17 12l1.62 6.86a1 1 0 0 1-.2.82c-.22.22-.52.32-.8.32L12 18.5l-5.62 1.5c-.28 0-.58-.1-.8-.32z"></path>
+                </svg>
+                <span class="logo-text">GreenAgro <span class="accent-text">Horizons</span></span>
+            </a>
+            
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation menu" id="menu-btn">
+                <span class="hamburger"></span>
+            </button>
+            
+            <nav class="nav-menu" id="navigation-bar">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" id="link-home">Home</a></li>
+                    <li><a href="#about" class="nav-link" id="link-about">Location</a></li>
+                    <li><a href="#portfolio" class="nav-link" id="link-portfolio">Portfolio</a></li>
+                    <li><a href="#market" class="nav-link" id="link-market">Strategy</a></li>
+                    <li><a href="#compliance" class="nav-link" id="link-compliance">Compliance</a></li>
+                    <li><a href="#financials" class="nav-link" id="link-financials">Financials</a></li>
+                    <li><a href="#exit" class="nav-link" id="link-exit">Exit Plan</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg" style="background-image: linear-gradient(135deg, rgba(8, 15, 12, 0.92) 20%, rgba(12, 28, 22, 0.8) 70%, rgba(8, 15, 12, 0.95) 100%), url('greenhouse_hero.png');"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge fade-in">Modern Climate-Resilient Agribusiness</span>
+                    <h1 class="hero-title fade-in delay-1">High-Yield Protected Horticulture in Rwanda</h1>
+                    <p class="hero-subtitle fade-in delay-2">
+                        Insulating production from unpredictable weather patterns through advanced greenhouse infrastructure and smart drip-irrigation networks in Gashora, Bugesera.
+                    </p>
+                    <div class="hero-ctas fade-in delay-3">
+                        <a href="#portfolio" class="btn btn-primary" id="hero-btn-portfolio">Explore Crops</a>
+                        <a href="#financials" class="btn btn-secondary" id="hero-btn-financials">Financial Breakdown</a>
+                    </div>
+                </div>
+                
+                <div class="hero-stats fade-in delay-3">
+                    <div class="stat-card">
+                        <div class="stat-num" id="stat-insulated">100%</div>
+                        <div class="stat-label">Weather Insulated</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num" id="stat-tax">0%</div>
+                        <div class="stat-label">Export Duty Rate</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-num" id="stat-capital">60M</div>
+                        <div class="stat-label">Frw Capital Setup</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Strategic Location Section -->
+        <section id="about" class="section location-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Production Hub</span>
+                    <h2 class="section-title">Strategic Location: Gashora, Bugesera</h2>
+                    <p class="section-subtitle">Transforming historic climate challenges into our primary competitive advantages.</p>
+                </div>
+                
+                <div class="location-grid">
+                    <div class="location-quote-panel">
+                        <div class="quote-icon">“</div>
+                        <blockquote>
+                            Historically, Bugesera has faced challenges with dry spells, but we are transforming this into our greatest competitive advantage. Bugesera receives abundant sunshine, which maximizes plant growth inside our greenhouses, while our proximity to the local lake systems ensures a permanent water source for our irrigation networks.
+                        </blockquote>
+                        <div class="quote-author">
+                            <span class="author-name">Operations & Logistics Hub</span>
+                            <span class="author-title">Gashora, Rwanda</span>
+                        </div>
+                    </div>
+                    
+                    <div class="logistics-cards-container">
+                        <div class="logistics-card hover-card" id="card-sunshine">
+                            <div class="card-icon-wrapper">
+                                <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="5"></circle>
+                                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                                </svg>
+                            </div>
+                            <h3>Abundant Sunshine</h3>
+                            <p>Bugesera receives intense solar radiation, facilitating optimal photosynthesis and maximizing plant growth acceleration inside our highly secure plastic-clad steel greenhouses.</p>
+                        </div>
+
+                        <div class="logistics-card hover-card" id="card-lakes">
+                            <div class="card-icon-wrapper">
+                                <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                                </svg>
+                            </div>
+                            <h3>Permanent Water Source</h3>
+                            <p>Proximity to Bugesera's local lake systems provides a constant, reliable supply of irrigation water to feed our smart drip-irrigation networks year-round.</p>
+                        </div>
+
+                        <div class="logistics-card hover-card" id="card-coldchain">
+                            <div class="card-icon-wrapper">
+                                <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                    <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                                </svg>
+                            </div>
+                            <h3>Uninterrupted Cold Chain</h3>
+                            <p>Located right next to the new Bugesera International Airport corridor and major Kigali highways. Harvested fresh, sorted, cooled, and transported to retail shelves or loaded onto cargo planes in hours.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Crop Portfolio Section -->
+        <section id="portfolio" class="section portfolio-section dark-alt-bg">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Premium Crop Selection</span>
+                    <h2 class="section-title">Our Premium Crop Portfolio</h2>
+                    <p class="section-subtitle">Optimized for export speed, local high-end luxury hospitality, and regional African networks.</p>
+                </div>
+
+                <!-- Tabs Navigation -->
+                <div class="tabs-nav-container">
+                    <div class="tabs-nav" id="portfolio-tabs">
+                        <button class="tab-btn active" data-tab="fruit-division" id="tab-btn-fruits">
+                            <svg class="tab-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15.5c0 .83-.67 1.5-1.5 1.5s-1.5-.67-1.5-1.5.67-1.5 1.5-1.5 1.5.67 1.5 1.5zm-1.5-3.5c-.55 0-1-.45-1-1V8.5c0-.55.45-1 1-1s1 .45 1 1V13c0 .55-.45 1-1 1z"></path>
+                            </svg>
+                            The Fruit Division
+                        </button>
+                        <button class="tab-btn" data-tab="vegetable-division" id="tab-btn-veg">
+                            <svg class="tab-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 3v18M3 12h18"></path>
+                            </svg>
+                            The Vegetable Division
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Tab Content Modules -->
+                <div class="tab-content-wrapper">
+                    <!-- Fruit Division -->
+                    <div class="tab-pane active" id="fruit-division">
+                        <div class="division-info">
+                            <div class="info-badge">Strategic Focus</div>
+                            <p>Fast-growing, immediate cash-flow crops optimized for rapid air-freight export to Europe and high-luxury Middle Eastern markets.</p>
+                        </div>
+                        
+                        <div class="crop-grid">
+                            <div class="crop-card hover-card" id="crop-passion-fruit">
+                                <div class="crop-card-img" style="background-image: linear-gradient(0deg, rgba(8, 15, 12, 0.95) 10%, rgba(8, 15, 12, 0.2) 100%), url('https://images.unsplash.com/photo-1534080391025-a87b8f11650c?auto=format&fit=crop&w=400&q=80');"></div>
+                                <div class="crop-card-body">
+                                    <div class="crop-category">Fruit Division</div>
+                                    <h3>Sweet Passion Fruits</h3>
+                                    <p class="crop-desc">Rich in sugars, highly aromatic, and grown under strict organic pesticide limits.</p>
+                                    <div class="crop-market">
+                                        <span class="market-label">Target Market</span>
+                                        <span class="market-value">Middle East (Dubai Luxury Hospitality)</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="crop-card hover-card" id="crop-pineapple">
+                                <div class="crop-card-img" style="background-image: linear-gradient(0deg, rgba(8, 15, 12, 0.95) 10%, rgba(8, 15, 12, 0.2) 100%), url('https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=400&q=80');"></div>
+                                <div class="crop-card-body">
+                                    <div class="crop-category">Fruit Division</div>
+                                    <h3>Pineapples</h3>
+                                    <p class="crop-desc">Golden sweet, selected and packed immediately to lock in maximum juices and quality.</p>
+                                    <div class="crop-market">
+                                        <span class="market-label">Target Market</span>
+                                        <span class="market-value">Middle East Hospitality & Kigali High-End</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="crop-card hover-card" id="crop-avocado">
+                                <div class="crop-card-img" style="background-image: linear-gradient(0deg, rgba(8, 15, 12, 0.95) 10%, rgba(8, 15, 12, 0.2) 100%), url('https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?auto=format&fit=crop&w=400&q=80');"></div>
+                                <div class="crop-card-body">
+                                    <div class="crop-category">Fruit Division</div>
+                                    <h3>Avocados</h3>
+                                    <p class="crop-desc">Rich, buttery Hass varieties, harvested at dry matter content specs for long shelf life.</p>
+                                    <div class="crop-market">
+                                        <span class="market-label">Target Market</span>
+                                        <span class="market-value">European & Middle East Supermarkets</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vegetable Division -->
+                    <div class="tab-pane" id="vegetable-division">
+                        <div class="division-info">
+                            <div class="info-badge">Strategic Focus</div>
+                            <p>Long-term, high-volume growth for both local luxury hospitality, supermarket chains, and regional African trade corridors.</p>
+                        </div>
+                        
+                        <div class="crop-grid">
+                            <div class="crop-card hover-card" id="crop-french-beans">
+                                <div class="crop-card-img" style="background-image: linear-gradient(0deg, rgba(8, 15, 12, 0.95) 10%, rgba(8, 15, 12, 0.2) 100%), url('https://images.unsplash.com/photo-1567375698348-5d9d5ae99de0?auto=format&fit=crop&w=400&q=80');"></div>
+                                <div class="crop-card-body">
+                                    <div class="crop-category">Vegetable Division</div>
+                                    <h3>French Beans</h3>
+                                    <p class="crop-desc">Perfectly straight, fiberless pods meeting strict aesthetic and sizing criteria.</p>
+                                    <div class="crop-market">
+                                        <span class="market-label">Target Market</span>
+                                        <span class="market-value">UK & EU (Solving winter deficits in France & NL)</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="crop-card hover-card" id="crop-chilies">
+                                <div class="crop-card-img" style="background-image: linear-gradient(0deg, rgba(8, 15, 12, 0.95) 10%, rgba(8, 15, 12, 0.2) 100%), url('https://images.unsplash.com/photo-1588252303782-cb80119abd6d?auto=format&fit=crop&w=400&q=80');"></div>
+                                <div class="crop-card-body">
+                                    <div class="crop-category">Vegetable Division</div>
+                                    <h3>Chilies (Bird's Eye / Habanero)</h3>
+                                    <p class="crop-desc">Intensely hot, uniform colors, sorted and cooled rapidly to prevent moisture mold.</p>
+                                    <div class="crop-market">
+                                        <span class="market-label">Target Market</span>
+                                        <span class="market-value">EU Importers & Local Kigali Hot Sauce Processors</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing, Marketing & Export Engine Section -->
+        <section id="market" class="section strategy-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Market Strategy</span>
+                    <h2 class="section-title">Dual Marketing & Premium Strategy</h2>
+                    <p class="section-subtitle">Securing premium off-season prices locally while activating an international export engine.</p>
+                </div>
+
+                <div class="strategy-grid">
+                    <div class="strategy-column hover-card" id="strategy-local">
+                        <div class="strategy-header">
+                            <div class="strategy-icon-box">
+                                <svg class="strategy-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                                </svg>
+                            </div>
+                            <h3>Local Market Activation</h3>
+                        </div>
+                        <ul class="strategy-list">
+                            <li>
+                                <strong>High-End Chains:</strong> Partnering with supermarkets like Simba and Sawa City to distribute fresh daily produce.
+                            </li>
+                            <li>
+                                <strong>Luxury Hospitality:</strong> Supplying boutique hotels and high-end restaurants in Kigali with premium greens.
+                            </li>
+                            <li>
+                                <strong>Dry-Season Premiums:</strong> Capitalizing on winter/dry seasons to demand a higher, highly profitable price when open-field agriculture collapses.
+                            </li>
+                            <li>
+                                <strong>Wholesale Market Penetration:</strong> Offering structured volume discounts at regional transport hubs like Nyabugogo to secure long-term purchase contracts.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="strategy-column hover-card" id="strategy-export">
+                        <div class="strategy-header">
+                            <div class="strategy-icon-box">
+                                <svg class="strategy-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                </svg>
+                            </div>
+                            <h3>International Export Engine</h3>
+                        </div>
+                        <ul class="strategy-list">
+                            <li>
+                                <strong>European Winter Solutions:</strong> Exporting French beans and chilies to the UK, France, and the Netherlands to bridge severe winter supply gaps.
+                            </li>
+                            <li>
+                                <strong>Middle East Luxury Trade:</strong> Transporting sweet passion fruits and pineapples to high-luxury hospitality accounts in Dubai.
+                            </li>
+                            <li>
+                                <strong>Zero-Waste Air Freight:</strong> Utilizing the close Bugesera Airport logistics line to move products from harvest to cargo hold in under 4 hours.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Compliance & Regulatory Pipeline Section -->
+        <section id="compliance" class="section compliance-section dark-alt-bg">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Regulatory Standards</span>
+                    <h2 class="section-title">Strict Export & Institutional Compliance</h2>
+                    <p class="section-subtitle">meeting international regulatory standards to unlock world-class export corridors.</p>
+                </div>
+
+                <div class="compliance-cards">
+                    <div class="compliance-card hover-card" id="comp-naeb">
+                        <div class="comp-icon-wrapper">
+                            <span class="comp-badge">NAEB</span>
+                        </div>
+                        <h3>Exporter Registration</h3>
+                        <p>Fully registered as an official exporter with the National Agricultural Export Development Board (NAEB), securing crucial market linkages and policy support.</p>
+                    </div>
+
+                    <div class="compliance-card hover-card" id="comp-rica">
+                        <div class="comp-icon-wrapper">
+                            <span class="comp-badge">RICA</span>
+                        </div>
+                        <h3>Phytosanitary Certification</h3>
+                        <p>Every shipment undergoes rigorous inspection by the Rwanda Inspectorate, Competition and Consumer Protection Authority (RICA) to secure export clearance and pest-free certificates.</p>
+                    </div>
+
+                    <div class="compliance-card hover-card" id="comp-globalgap">
+                        <div class="comp-icon-wrapper">
+                            <span class="comp-badge">GlobalGAP</span>
+                        </div>
+                        <h3>Agricultural Practice Standards</h3>
+                        <p>Adhering to strict European supermarket safety standards, validating chemical tracking, soil health, and worker welfare compliance.</p>
+                    </div>
+
+                    <div class="compliance-card hover-card" id="comp-taxincentive">
+                        <div class="comp-icon-wrapper font-bold-green">
+                            <span class="comp-badge">0% Tax</span>
+                        </div>
+                        <h3>Tax Duty Incentives</h3>
+                        <p>Enjoying 0% raw agricultural export duty under Rwandan law, enabling us to safely repatriate 100% of foreign currency profits back to Rwanda.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Capital Requirements Calculator Section -->
+        <section id="financials" class="section financials-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Financial Plan</span>
+                    <h2 class="section-title">Capital Requirements & Allocations</h2>
+                    <p class="section-subtitle">Interactive breakdown of the initial startup capital required for GreenAgro Horizons.</p>
+                </div>
+
+                <div class="financials-widget">
+                    <div class="financials-card shadow-lg">
+                        <div class="widget-head">
+                            <h3>Startup Cost Breakdown</h3>
+                            <div class="total-funding">
+                                <span class="label">Total Initial Capital</span>
+                                <span class="value" id="calc-total-capital">Frw 60,000,000</span>
+                            </div>
+                        </div>
+
+                        <!-- Progress Bar Graph -->
+                        <div class="funding-progress-container">
+                            <div class="funding-bar" id="bar-greenhouse" style="width: 58.3%;" data-cost="35000000" data-label="Greenhouses & Drip Systems"></div>
+                            <div class="funding-bar" id="bar-land" style="width: 13.3%;" data-cost="8000000" data-label="Land Lease & Grading"></div>
+                            <div class="funding-bar" id="bar-seeds" style="width: 8.3%;" data-cost="5000000" data-label="Seeds & Inputs"></div>
+                            <div class="funding-bar" id="bar-working" style="width: 20.1%;" data-cost="12000000" data-label="Working Capital Buffer"></div>
+                        </div>
+
+                        <!-- Interactive Capital List -->
+                        <div class="capital-interactive-list">
+                            <div class="capital-item active" data-percent="58.3" data-amount="35000000" data-target="greenhouse">
+                                <div class="item-color-indicator bg-greenhouse"></div>
+                                <div class="item-details">
+                                    <div class="item-name">Greenhouse Infrastructure & Drip Systems</div>
+                                    <div class="item-desc">High-quality plastic cladding, steel frames, drip lines, and water pumps.</div>
+                                </div>
+                                <div class="item-amount-wrap">
+                                    <div class="item-amount">Frw 35,000,000</div>
+                                    <div class="item-percentage">58.3%</div>
+                                </div>
+                            </div>
+
+                            <div class="capital-item" data-percent="13.3" data-amount="8000000" data-target="land">
+                                <div class="item-color-indicator bg-land"></div>
+                                <div class="item-details">
+                                    <div class="item-name">Land Preparation & Lease (Gashora)</div>
+                                    <div class="item-desc">Securing multi-year agricultural land lease, site grading, and fencing.</div>
+                                </div>
+                                <div class="item-amount-wrap">
+                                    <div class="item-amount">Frw 8,000,000</div>
+                                    <div class="item-percentage">13.3%</div>
+                                </div>
+                            </div>
+
+                            <div class="capital-item" data-percent="8.3" data-amount="5000000" data-target="seeds">
+                                <div class="item-color-indicator bg-seeds"></div>
+                                <div class="item-details">
+                                    <div class="item-name">High-Yield Seeds & Farming Inputs</div>
+                                    <div class="item-desc">Certified disease-resistant seeds, organic fertilizers, and biocontrol tools.</div>
+                                </div>
+                                <div class="item-amount-wrap">
+                                    <div class="item-amount">Frw 5,000,000</div>
+                                    <div class="item-percentage">8.3%</div>
+                                </div>
+                            </div>
+
+                            <div class="capital-item" data-percent="20.1" data-amount="12000000" data-target="working">
+                                <div class="item-color-indicator bg-working"></div>
+                                <div class="item-details">
+                                    <div class="item-name">Working Capital Buffer (OpEx)</div>
+                                    <div class="item-desc">Salaries, water utilities, and transport for the first two harvest cycles.</div>
+                                </div>
+                                <div class="item-amount-wrap">
+                                    <div class="item-amount">Frw 12,000,000</div>
+                                    <div class="item-percentage">20.1%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Side details display -->
+                    <div class="financials-info-display hover-card">
+                        <div id="financial-detail-content">
+                            <h4 id="detail-title">Greenhouse Infrastructure & Drip Systems</h4>
+                            <p class="detail-number" id="detail-cost">Frw 35,000,000</p>
+                            <p class="detail-description" id="detail-desc">This is our major capital asset. It covers modern galvanized steel frames, high-strength plastic cladding optimized for heat containment, and precise drip irrigation manifolds designed to conserve water while feeding fertilizer directly to crop root systems.</p>
+                            <div class="detail-impact-box">
+                                <strong>Operational Impact:</strong> Complete insulation from weather variations and dry spells.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Accounting & Taxation System Section -->
+        <section id="accounting" class="section accounting-section dark-alt-bg">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Governance</span>
+                    <h2 class="section-title">Accounting & Information Management</h2>
+                    <p class="section-subtitle">Rigorous bookkeeping integrated with standard tax compliance modules.</p>
+                </div>
+
+                <div class="accounting-grid">
+                    <div class="accounting-panel">
+                        <h3>Compliance Systems</h3>
+                        
+                        <div class="acc-system-card hover-card">
+                            <div class="acc-icon-box">
+                                <svg class="acc-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    <polyline points="10 9 9 9 8 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="acc-details">
+                                <h4>Primary Accounting Documents</h4>
+                                <p>Mandatory issuance of **Invoices & Receipts** for every transaction, backed by signed **Delivery Notes** and verified **Petty Cash Vouchers** for operational micro-transactions.</p>
+                            </div>
+                        </div>
+
+                        <div class="acc-system-card hover-card">
+                            <div class="acc-icon-box">
+                                <svg class="acc-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="9" y1="3" x2="9" y2="21"></line>
+                                </svg>
+                            </div>
+                            <div class="acc-details">
+                                <h4>Books of Account</h4>
+                                <p>Double-entry accounting systems utilizing a strict **Cash Book** synchronized with dedicated **Sales & Purchases Ledgers** for transparency.</p>
+                            </div>
+                        </div>
+
+                        <div class="acc-system-card hover-card">
+                            <div class="acc-icon-box">
+                                <svg class="acc-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                                </svg>
+                            </div>
+                            <div class="acc-details">
+                                <h4>Software Integration</h4>
+                                <p>Cloud-based systems (QuickBooks/Wave) configured to calculate agricultural asset depreciation, specifically greenhouse plastic degradation and irrigation line wear.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tax-declaration-panel hover-card" id="tax-panel">
+                        <div class="tax-header">
+                            <span class="tax-logo-text">RRA Tax Declaration</span>
+                            <div class="status-indicator">Active Compliance</div>
+                        </div>
+                        <p class="tax-intro">Detailed declarations filed regularly with the Rwanda Revenue Authority (RRA):</p>
+                        
+                        <div class="tax-list">
+                            <div class="tax-list-item">
+                                <div class="tax-bullet">15th</div>
+                                <div class="tax-info">
+                                    <strong>PAYE & RSSB Deductions:</strong> Monthly filing and statutory employee pension contributions compiled and paid on time.
+                                </div>
+                            </div>
+                            <div class="tax-list-item">
+                                <div class="tax-bullet">2 Years</div>
+                                <div class="tax-info">
+                                    <strong>Patente Exemption:</strong> Exempted from the local trading license tax (Patente) as an agricultural startup with capital under Frw 70 Million.
+                                </div>
+                            </div>
+                            <div class="tax-list-item">
+                                <div class="tax-bullet">20M</div>
+                                <div class="tax-info">
+                                    <strong>VAT & EBM Software:</strong> Once our annual turnover crosses Frw 20 million, we will register for VAT, issuing RRA-compliant invoices via virtual EBM software.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Risk Management & Exit Strategy Section -->
+        <section id="exit" class="section exit-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Risk & Security</span>
+                    <h2 class="section-title">Compliant Corporate Exit Strategy</h2>
+                    <p class="section-subtitle">Disciplined steps map out corporate wind-down sequences to protect shareholders in unexpected events.</p>
+                </div>
+
+                <!-- Timeline Component -->
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-item" id="exit-step-1">
+                        <div class="timeline-marker">1</div>
+                        <div class="timeline-content hover-card">
+                            <span class="step-num">Step One</span>
+                            <h3>Shareholder Resolution</h3>
+                            <p>A formal, notarized board vote to voluntarily dissolve the company, ensuring consensus among all active shareholders and directors.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" id="exit-step-2">
+                        <div class="timeline-marker">2</div>
+                        <div class="timeline-content hover-card">
+                            <span class="step-num">Step Two</span>
+                            <h3>RRA Tax Clearance</h3>
+                            <p>Submitting our financial books to the Rwanda Revenue Authority for a final audit, guaranteeing all historical taxes and employee PAYE are paid in full with zero debt.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" id="exit-step-3">
+                        <div class="timeline-marker">3</div>
+                        <div class="timeline-content hover-card">
+                            <span class="step-num">Step Three</span>
+                            <h3>Asset Liquidation</h3>
+                            <p>Systematically selling off highly valuable physical assets—including our galvanized steel greenhouse frames, water pumps, delivery vehicles, and sorting lines—to pay off outstanding suppliers or creditors.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" id="exit-step-4">
+                        <div class="timeline-marker">4</div>
+                        <div class="timeline-content hover-card">
+                            <span class="step-num">Step Four</span>
+                            <h3>RDB De-registration</h3>
+                            <p>Officially filing tax clearance and final dissolution papers with the Registrar General to strike GreenAgro Horizons Ltd. off the active business registry, legally closing the company with zero lingering liabilities.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exit-summary-box hover-card">
+                    <h4>Conclusion</h4>
+                    <p>GreenAgro Horizons Ltd. is a meticulously planned, climate-insulated, and highly scalable enterprise. By producing premium avocados, passion fruits, pineapples, French beans, and chilies in Gashora, we are perfectly positioned to dominate the local hospitality market, tap into lucrative European and Middle Eastern export corridors, create stable jobs, and proudly advance Rwanda’s national agricultural GDP.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Main Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <span class="footer-logo">GreenAgro <span class="accent-text">Horizons</span></span>
+                <p>Climate-Resilient Protected Horticulture. Insulated production, premium exports, global standards.</p>
+            </div>
+            <div class="footer-right">
+                <p>&copy; 2026 GreenAgro Horizons Ltd. All Rights Reserved.</p>
+                <p class="legal-disclaimer">Registered under Rwanda Development Board (RDB). Compliance under NAEB, RICA, and GlobalGAP.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
